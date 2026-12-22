@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 
 /**
- * Definição dos 6 módulos do SMARTHAIL.
+ * Definição dos 6 módulos do Greg.AI.
  * Usada pelo mosaico (Home), pela página explicativa (FeatureDetail) e pelas abas do Dashboard.
  * As classes Tailwind ficam escritas por extenso para não serem removidas no build.
  */
@@ -17,7 +17,7 @@ export const MODULES = [
     short: 'Condições atuais do veículo e histórico das últimas 60 horas.',
     subtitle: 'Temperatura, umidade, vento e pressão em tempo real',
     description:
-      'Acompanhe as condições meteorológicas exatamente onde seu veículo está. O SMARTHAIL coleta leituras de hora em hora — temperatura, mínima e máxima do dia, umidade, vento e pressão atmosférica — e guarda o histórico das últimas 60 horas para você entender como o tempo evoluiu.',
+      'Acompanhe as condições meteorológicas exatamente onde seu veículo está. O Greg.AI coleta leituras de hora em hora — temperatura, mínima e máxima do dia, umidade, vento e pressão atmosférica — e guarda o histórico das últimas 60 horas para você entender como o tempo evoluiu.',
     icon: CloudSun,
     gradient: 'from-sky-500 to-blue-600',
     text: 'text-sky-400',
@@ -80,7 +80,7 @@ export const MODULES = [
     short: 'Probabilidade e intensidade de chuva, granizo e geada.',
     subtitle: 'Antecipe o risco antes que ele chegue',
     description:
-      'O SMARTHAIL analisa a previsão das próximas 72 horas e calcula o risco de chuva, granizo e geada para a localização do veículo. Você vê a probabilidade, a intensidade esperada, a janela de tempo e recomendações práticas de proteção.',
+      'O Greg.AI analisa a previsão das próximas 72 horas e calcula o risco de chuva, granizo e geada para a localização do veículo. Você vê a probabilidade, a intensidade esperada, a janela de tempo e recomendações práticas de proteção.',
     icon: TrendingUp,
     gradient: 'from-violet-500 to-purple-600',
     text: 'text-violet-400',
@@ -143,7 +143,7 @@ export const MODULES = [
     short: 'Abertura e acompanhamento de sinistros com provas.',
     subtitle: 'Relatório de dano pronto para a seguradora',
     description:
-      'Quando o pior acontece, o SMARTHAIL gera o relatório do sinistro com data, hora, coordenadas GPS, intensidade do impacto e a condição climática no momento do dano. Uma etapa de dupla checagem garante que tudo está correto antes do registro.',
+      'Quando o pior acontece, o Greg.AI gera o relatório do sinistro com data, hora, coordenadas GPS, intensidade do impacto e a condição climática no momento do dano. Uma etapa de dupla checagem garante que tudo está correto antes do registro.',
     icon: Umbrella,
     gradient: 'from-rose-500 to-pink-600',
     text: 'text-rose-400',
@@ -174,7 +174,7 @@ export const MODULES = [
     short: 'Inflar, desinflar e diagnosticar a capa protetora.',
     subtitle: 'Controle total da capa inflável',
     description:
-      'Comande a capa inflável do SMARTHAIL de onde estiver. Infle antes de uma tempestade, desinfle quando o risco passar e acompanhe o diagnóstico completo: aderência dos magnetos, integridade do material e nível da bateria.',
+      'Comande a capa inflável do Greg.AI de onde estiver. Infle antes de uma tempestade, desinfle quando o risco passar e acompanhe o diagnóstico completo: aderência dos magnetos, integridade do material e nível da bateria.',
     icon: ShieldCheck,
     gradient: 'from-cyan-500 to-blue-600',
     text: 'text-cyan-400',

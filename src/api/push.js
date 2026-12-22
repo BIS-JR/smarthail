@@ -61,7 +61,7 @@ export async function getPushStatus() {
 export async function enablePush(location) {
   if (!isPushAvailable()) throw new Error('Notificações não são suportadas neste navegador.');
   if (needsInstallForPush()) {
-    throw new Error('No iPhone, adicione o SMARTHAIL à tela de início (Compartilhar → Adicionar à Tela de Início) e ative por lá.');
+    throw new Error('No iPhone, adicione o Greg.AI à tela de início (Compartilhar → Adicionar à Tela de Início) e ative por lá.');
   }
 
   const permission = await Notification.requestPermission();
@@ -86,7 +86,7 @@ export async function enablePush(location) {
   });
   if (error) throw new Error(error.message);
 
-  await reg.showNotification('SMARTHAIL', {
+  await reg.showNotification('Greg.AI', {
     body: 'Notificações ativadas. Você será avisado sobre riscos altos para o seu veículo.',
     icon: `${import.meta.env.BASE_URL}icons/icon-192.png`,
     tag: 'smarthail-welcome',

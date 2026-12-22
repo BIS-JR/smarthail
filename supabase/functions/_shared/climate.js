@@ -1,5 +1,5 @@
 /**
- * Núcleo climático do SMARTHAIL — JavaScript puro, sem dependências de navegador.
+ * Núcleo climático do Greg.AI — JavaScript puro, sem dependências de navegador.
  *
  * Usado em dois lugares, para que o cálculo seja idêntico:
  *   - no app (src/api/weather.js reexporta este módulo);
@@ -39,7 +39,7 @@ export async function fetchOpenMeteo(lat, lng) {
   return res.json();
 }
 
-/** Converte código WMO + temperatura/vento em uma condição do SMARTHAIL. */
+/** Converte código WMO + temperatura/vento em uma condição do Greg.AI. */
 export function conditionFromCode(code, temp, wind) {
   if (code === 96 || code === 99) return 'hail';
   if (code === 95) return 'storm';

@@ -17,8 +17,8 @@ const menuSections = {
         <div className="mb-4 flex items-center gap-3">
           <ShieldCheck className="h-8 w-8 text-blue-400" />
           <div>
-            <p className="text-lg font-bold text-white">SMARTHAIL</p>
-            <p className="text-xs text-blue-400">Proteção Climática Automotiva</p>
+            <p className="text-lg font-bold text-white">Greg.AI</p>
+            <p className="text-xs text-blue-400">Weather Intelligence</p>
           </div>
         </div>
         <p><span className="font-semibold text-white">Versão:</span> 1.1.0</p>
@@ -69,11 +69,11 @@ const menuSections = {
       <div className="space-y-4 text-sm text-slate-300">
         <div className="mb-4 text-center">
           <ShieldCheck className="mx-auto mb-2 h-12 w-12 text-blue-400" />
-          <p className="text-xl font-bold text-white">SMARTHAIL</p>
-          <p className="text-blue-400">Sistema Inteligente de Proteção Veicular</p>
+          <p className="text-xl font-bold text-white">Greg.AI</p>
+          <p className="text-blue-400">Weather Intelligence</p>
         </div>
         <p>
-          O SMARTHAIL é uma plataforma completa de proteção climática automotiva que combina uma capa especial
+          O Greg.AI é uma plataforma completa de proteção climática automotiva que combina uma capa especial
           inteligente com monitoramento meteorológico avançado.
         </p>
         <div className="border-t border-slate-700 pt-3">

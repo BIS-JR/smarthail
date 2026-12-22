@@ -15,7 +15,7 @@ export default function PushBanner() {
           {status === 'denied'
             ? 'As notificações estão bloqueadas. Libere-as nas configurações do site no navegador (ícone de cadeado ao lado do endereço).'
             : needsInstall
-              ? 'No iPhone, toque em Compartilhar → "Adicionar à Tela de Início", abra o SMARTHAIL por lá e ative.'
+              ? 'No iPhone, toque em Compartilhar → "Adicionar à Tela de Início", abra o Greg.AI por lá e ative.'
               : 'Avisamos quando houver risco alto de granizo, tempestade, vento ou alagamento onde você está.'}
         </p>
       </div>

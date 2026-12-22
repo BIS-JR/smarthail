@@ -1,4 +1,4 @@
--- SMARTHAIL — agenda a verificação de alertas a cada 30 minutos.
+-- Greg.AI — agenda a verificação de alertas a cada 30 minutos.
 -- Executado uma vez após o deploy da função (substitua __FUNCTION_URL__):
 --   https://<project-ref>.supabase.co/functions/v1/check-alerts
 create extension if not exists pg_cron;

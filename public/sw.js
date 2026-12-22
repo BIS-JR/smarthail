@@ -1,4 +1,4 @@
-/* SMARTHAIL — service worker
+/* Greg.AI — service worker
  * Responsável apenas por notificações push. Não faz cache de páginas,
  * para que o app sempre carregue a versão mais recente publicada.
  */
@@ -14,7 +14,7 @@ self.addEventListener('push', (event) => {
     data = { body: event.data ? event.data.text() : '' };
   }
   const scope = self.registration.scope; // ex.: https://smarthail.onrender.com/
-  const title = data.title || 'SMARTHAIL';
+  const title = data.title || 'Greg.AI';
 
   event.waitUntil(
     self.registration.showNotification(title, {

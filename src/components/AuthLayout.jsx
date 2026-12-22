@@ -18,7 +18,7 @@ export default function AuthLayout({ title, subtitle, children, footer }) {
           <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 shadow-lg shadow-blue-600/30">
             <ShieldCheck className="h-7 w-7 text-white" />
           </div>
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-blue-400">SMARTHAIL</p>
+          <p className="text-xs font-semibold tracking-[0.3em] text-blue-400">Greg.AI</p>
           <h1 className="mt-2 text-2xl font-bold">{title}</h1>
           {subtitle && <p className="mt-1 text-sm text-slate-400">{subtitle}</p>}
         </div>

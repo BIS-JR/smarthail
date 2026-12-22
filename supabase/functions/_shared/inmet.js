@@ -10,14 +10,14 @@
 
 const INMET_URL = 'https://apiprevmet3.inmet.gov.br/avisos/ativos';
 
-// Graus de severidade do INMET → severidade do SMARTHAIL
+// Graus de severidade do INMET → severidade do Greg.AI
 const SEVERITY = {
   'perigo potencial': 'medium',
   perigo: 'high',
   'grande perigo': 'critical',
 };
 
-// Tipo do aviso (campo "descricao") → tipo de alerta do SMARTHAIL.
+// Tipo do aviso (campo "descricao") → tipo de alerta do Greg.AI.
 // Avisos sem impacto direto no veículo (baixa umidade, onda de calor) são ignorados.
 function mapType(descricao, riscos) {
   const d = descricao.toLowerCase();
@@ -70,7 +70,7 @@ export function pointInPolygons(lng, lat, polygons) {
 export async function fetchInmetWarnings() {
   const res = await fetch(INMET_URL, {
     signal: AbortSignal.timeout(20000),
-    headers: { 'User-Agent': 'SMARTHAIL/1.1 (monitoramento climatico veicular)' },
+    headers: { 'User-Agent': 'Greg.AI/1.1 (monitoramento climatico veicular)' },
   });
   if (!res.ok) throw new Error(`INMET respondeu ${res.status}`);
   const data = await res.json();
@@ -102,7 +102,7 @@ export async function fetchInmetWarnings() {
   return warnings;
 }
 
-/** Avisos do INMET que cobrem a posição, no formato ClimateAlert do SMARTHAIL. */
+/** Avisos do INMET que cobrem a posição, no formato ClimateAlert do Greg.AI. */
 export function inmetAlertsFor(warnings, location) {
   const now = Date.now();
   return warnings

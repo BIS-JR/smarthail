@@ -1,8 +1,8 @@
-# 🛡️ SMARTHAIL
+# 🛡️ Greg.AI — Weather Intelligence
 
-**Plataforma de proteção climática inteligente para automóveis.**
+**Weather Intelligence — plataforma de proteção climática inteligente para automóveis.**
 
-O SMARTHAIL monitora as condições meteorológicas em tempo real na localização do veículo, antecipa riscos (chuva, granizo, geada, vento, alagamento), comanda uma capa inflável de proteção e gera relatórios de sinistro prontos para a seguradora.
+O Greg.AI monitora as condições meteorológicas em tempo real na localização do veículo, antecipa riscos (chuva, granizo, geada, vento, alagamento), comanda uma capa inflável de proteção e gera relatórios de sinistro prontos para a seguradora.
 
 > Projeto recriado a partir do protótipo feito no Base44, agora como aplicação React independente, **sem dependência do Base44**, com dados meteorológicos reais.
 

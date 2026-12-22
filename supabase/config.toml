@@ -231,7 +231,7 @@ enabled = true
 # addresses. If disabled, only the new email is required to confirm.
 double_confirm_changes = true
 # If enabled, users need to confirm their email address before signing in.
-# SMARTHAIL: fica desligado até o SMTP próprio (Gmail) ser configurado no painel — o e-mail
+# Greg.AI: fica desligado até o SMTP próprio (Gmail) ser configurado no painel — o e-mail
 # padrão do Supabase só entrega para membros da organização. Depois do SMTP, mudar para true.
 enable_confirmations = false
 # If enabled, users will need to reauthenticate or have logged in recently to change their password.
@@ -256,14 +256,14 @@ otp_expiry = 3600
 # admin_email = "admin@email.com"
 # sender_name = "Admin"
 
-# Modelos de e-mail do SMARTHAIL (pt-BR) — no plano gratuito exigem SMTP próprio.
+# Modelos de e-mail do Greg.AI (pt-BR) — no plano gratuito exigem SMTP próprio.
 # Ative (descomente) depois de configurar o SMTP do Gmail no painel.
 # [auth.email.template.confirmation]
-# subject = "Seu código SMARTHAIL: {{ .Token }}"
+# subject = "Seu código Greg.AI: {{ .Token }}"
 # content_path = "./supabase/templates/confirmation.html"
 
 # [auth.email.template.recovery]
-# subject = "Redefinição de senha — SMARTHAIL"
+# subject = "Redefinição de senha — Greg.AI"
 # content_path = "./supabase/templates/recovery.html"
 
 # Uncomment to customize notification email template
@@ -437,12 +437,12 @@ enabled = true
 # and column/key alignment. Set to "null" to emit raw, unformatted SQL.
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":180,\"commaStyle\":\"trailing\"}"
 
-# SMARTHAIL — verificação de alertas e envio de push (chamada pelo pg_cron).
+# Greg.AI — verificação de alertas e envio de push (chamada pelo pg_cron).
 # Sem JWT: a função é protegida por um intervalo mínimo entre execuções
 # e só lê dados com a service role do próprio projeto.
 [functions.check-alerts]
 verify_jwt = false
 
-# SMARTHAIL — avisos do INMET para o app (exige usuário logado)
+# Greg.AI — avisos do INMET para o app (exige usuário logado)
 [functions.inmet-alerts]
 verify_jwt = true

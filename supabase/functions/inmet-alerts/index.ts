@@ -1,4 +1,4 @@
-// SMARTHAIL — inmet-alerts
+// Greg.AI — inmet-alerts
 //
 // Chamada pelo app (usuário logado) a cada sincronização: devolve os avisos
 // oficiais do INMET que cobrem a posição informada. O INMET não libera CORS,

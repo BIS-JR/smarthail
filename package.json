@@ -2,7 +2,7 @@
   "name": "smarthail",
   "private": true,
   "version": "1.0.0",
-  "description": "SMARTHAIL — plataforma de proteção climática inteligente para automóveis",
+  "description": "Greg.AI — Weather Intelligence: plataforma de proteção climática inteligente para automóveis",
   "type": "module",
   "scripts": {
     "dev": "vite",

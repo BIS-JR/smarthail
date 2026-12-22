@@ -33,7 +33,7 @@ function Row({ label, children }) {
 function buildSummary({ intensity, locationName, condition, date }) {
   return `Sinistro registrado em ${moment(date).format('DD/MM/YYYY [às] HH:mm')} em ${locationName}. ` +
     `Impacto de intensidade ${intensityLabels[intensity].toLowerCase()} com condição climática "${labelMap[condition] ?? 'não informada'}" no momento do registro. ` +
-    'Dados de localização e clima coletados automaticamente pelo SMARTHAIL.';
+    'Dados de localização e clima coletados automaticamente pelo Greg.AI.';
 }
 
 function NewClaimDialog({ open, onOpenChange, onCreated }) {

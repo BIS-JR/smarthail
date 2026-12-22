@@ -1,4 +1,4 @@
-// SMARTHAIL — check-alerts
+// Greg.AI — check-alerts
 //
 // Executada pelo pg_cron a cada 30 minutos. Para cada usuário com notificações
 // ativas: busca a previsão na última posição conhecida, calcula riscos e alertas
